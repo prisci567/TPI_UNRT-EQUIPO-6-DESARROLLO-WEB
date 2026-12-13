@@ -108,4 +108,8 @@ Un programa interactivo que hace preguntas al usuario sobre sus preferencias y, 
 
 Un sitio web educativo y visual para el consumidor hogareño. Explica paso a paso cómo preparar café con cada métodos (Prensa Francesa, V60, Aeropress, Espresso).
 
+### Recomendador
+
+https://recomendador-app.streamlit.app/
+
 **Tecnología:** HTML5 · CSS3 · JavaScript  
